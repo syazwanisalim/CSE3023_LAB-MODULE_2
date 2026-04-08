@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+<head>
+    <title>Add Product</title>
+</head>
+<body>
+    <h2>Add Product</h2>
+
+    <form action="InsertProductServlet" method="post">
+        Name: <input type="text" name="name"><br><br>
+        Category: <input type="text" name="category"><br><br>
+        Price: <input type="text" name="price"><br><br>
+        Quantity: <input type="text" name="quantity"><br><br>
+
+        <input type="submit" value="Add Product">
+    </form>
+
+    <br>
+    <a href="ViewProductServlet">View Products</a>
+</body>
+</html>
